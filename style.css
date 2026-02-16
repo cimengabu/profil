@@ -1,0 +1,309 @@
+/* ===== style.css ===== */
+/* Semua styling terpisah dari HTML, fokus pada profil website */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(145deg, #f7f9fc 0%, #eef2f7 100%);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 1.5rem;
+    color: #1e293b;
+}
+
+/* kartu profil utama */
+.profile-card {
+    max-width: 780px;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    background: #ffffff;
+    border-radius: 36px;
+    box-shadow: 0 20px 35px -8px rgba(0, 0, 0, 0.08), 0 8px 12px -4px rgba(0, 0, 0, 0.02);
+    padding: 2.5rem 2.2rem;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    transition: all 0.25s ease;
+}
+
+/* ----- LAYOUT: FOTO DI POJOK KIRI ATAS ----- */
+.profile-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 1.8rem;
+    flex-wrap: wrap;
+    margin-bottom: 2rem;
+}
+
+/* container foto pojok kiri */
+.photo-container {
+    flex-shrink: 0;
+    width: 120px;
+    height: 120px;
+    border-radius: 24px;
+    background: linear-gradient(135deg, #a5b4fc, #818cf8);
+    padding: 5px;
+    box-shadow: 0 12px 18px -6px rgba(79, 70, 229, 0.2);
+    transition: transform 0.3s;
+}
+
+.photo-container:hover {
+    transform: scale(1.02);
+}
+
+.profile-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 3px solid white;
+    background-color: #f1f5f9;
+    display: block;
+}
+
+/* teks di samping foto */
+.intro-text {
+    flex: 1;
+    min-width: 200px;
+    margin-top: 0.25rem;
+}
+
+.intro-name {
+    font-size: 1.9rem;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    line-height: 1.2;
+    color: #0f172a;
+    margin-bottom: 0.35rem;
+}
+
+.intro-badge {
+    background: #e0e7ff;
+    color: #4338ca;
+    padding: 0.3rem 1rem;
+    border-radius: 40px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    display: inline-block;
+    backdrop-filter: blur(4px);
+}
+
+.info-detail {
+    margin-top: 0.6rem;
+    color: #475569;
+    font-size: 0.9rem;
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+/* dot pattern dekoratif */
+.dot-pattern {
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    background: #818cf8;
+    border-radius: 50%;
+    margin: 0 0.2rem;
+    opacity: 0.6;
+}
+
+/* ----- TENTANG SAYA (tepat di bawah foto) ----- */
+.about-section {
+    margin-top: 1.8rem;
+    padding-top: 1.5rem;
+    border-top: 2px dashed #d9e2ef;
+}
+
+.section-title {
+    font-size: 1.5rem;
+    font-weight: 650;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    color: #1e293b;
+    margin-bottom: 1.25rem;
+}
+
+.section-title i {
+    color: #6366f1;
+    font-size: 1.7rem;
+}
+
+.title-line {
+    flex: 1;
+    border-bottom: 2px solid #e2e8f0;
+    margin-left: 8px;
+}
+
+.about-description {
+    background: #f8fafc;
+    padding: 1.5rem 1.8rem;
+    border-radius: 24px;
+    font-size: 1.05rem;
+    line-height: 1.65;
+    color: #334155;
+    border: 1px solid #ffffff;
+    box-shadow: inset 0 1px 4px rgba(0,0,0,0.02);
+    margin-bottom: 0.5rem;
+}
+
+.about-description strong {
+    color: #0f172a;
+    font-weight: 600;
+}
+
+.highlight {
+    color: #4f46e5;
+    font-weight: 500;
+}
+
+.about-p {
+    margin-bottom: 0.75rem;
+}
+
+.about-location {
+    margin-top: 0.9rem;
+    font-style: italic;
+    color: #4b5563;
+}
+
+/* ----- BAGIAN BUTTON MEDIA SOSIAL (paling bawah) ----- */
+.social-section {
+    margin-top: 2.8rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.social-label {
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: #64748b;
+    font-weight: 400;
+    margin-bottom: 1rem;
+}
+
+.social-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 1.2rem;
+}
+
+/* tombol sosial media */
+.btn-social {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    background: white;
+    border: none;
+    padding: 0.8rem 1.6rem;
+    border-radius: 50px;
+    font-size: 1rem;
+    font-weight: 500;
+    color: #1e293b;
+    box-shadow: 0 6px 12px -6px rgba(0,0,0,0.08);
+    transition: all 0.25s;
+    border: 1px solid rgba(203, 213, 225, 0.4);
+    cursor: pointer;
+    text-decoration: none;
+    background: #ffffff;
+}
+
+.btn-social i {
+    font-size: 1.3rem;
+    transition: transform 0.2s;
+}
+
+.btn-social:hover {
+    background: #f1f5f9;
+    border-color: #94a3b8;
+    box-shadow: 0 12px 18px -8px rgba(0,0,0,0.12);
+    transform: translateY(-3px);
+}
+
+.btn-social:hover i {
+    transform: scale(1.1);
+}
+
+/* warna ikon branding */
+.btn-social .fa-instagram { 
+    color: #d62976; 
+}
+.btn-social .fa-x-twitter { 
+    color: #000000; 
+}
+.btn-social .fa-linkedin { 
+    color: #0a66c2; 
+}
+.btn-social .fa-github { 
+    color: #171515; 
+}
+.btn-social .fa-facebook { 
+    color: #1877f2; 
+}
+
+.btn-social-link {
+    text-decoration: none;
+}
+
+.social-hint {
+    margin-top: 1.5rem; 
+    font-size: 0.8rem; 
+    color: #6b7280; 
+    letter-spacing: 0.3px;
+}
+
+/* footer */
+.profile-footer {
+    margin-top: 2rem; 
+    text-align: center; 
+    color: #94a3b8; 
+    font-size: 0.75rem; 
+    border-top: 1px solid #e2e8f0; 
+    padding-top: 1.2rem;
+}
+
+/* responsive */
+@media (max-width: 550px) {
+    .profile-card {
+        padding: 1.8rem 1.5rem;
+    }
+    .profile-header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .photo-container {
+        width: 110px;
+        height: 110px;
+        margin-bottom: 0.2rem;
+    }
+    .intro-text {
+        text-align: center;
+    }
+    .info-detail {
+        justify-content: center;
+    }
+    .social-buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+    .btn-social {
+        width: 100%;
+        justify-content: center;
+    }
+}
